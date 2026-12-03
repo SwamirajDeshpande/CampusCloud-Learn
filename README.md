@@ -2,7 +2,7 @@
 
 ### A Cloud-Based Academic Resource Sharing Platform
 
-CampusCloud Learn is a web application designed to help students discover and share academic learning resources in one place. Built using Python and Streamlit, the application integrates Firebase Cloud Firestore to store academic resource information.
+CampusCloud Learn is a web application designed to help students discover and share academic learning resources in one place. Built using Python & Streamlit, the application integrates Firebase Cloud Firestore to store academic resource information.
 
 The project demonstrates how a web application can be deployed online and connected to a cloud database.
 
